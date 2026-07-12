@@ -35,3 +35,14 @@
 - Push 2-4 meaningful commits each week
 - Avoid fake/spam commits
 - Keep each commit focused and documented
+
+## Weekly Tracking Template
+
+Use this template each week in GitHub Issues or Discussions:
+
+- Week number:
+- Completed tasks:
+- PR links:
+- Closed issues:
+- Test status:
+- Next week plan:
